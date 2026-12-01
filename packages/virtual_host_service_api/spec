@@ -4,7 +4,7 @@ dependencies:
 - ruby
 - libpq
 files:
-- ruby/ruby-3.1.2.tar.gz
-- ruby/rubygems-3.4.14.tgz
-- ruby/bundler-2.3.25.gem
+- ruby/ruby-3.4.13.tar.gz
+- ruby/rubygems-3.6.9.tgz
+- ruby/bundler-2.6.9.gem
 - virtual_host_service_api/**/*
