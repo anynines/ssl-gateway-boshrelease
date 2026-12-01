@@ -9,9 +9,9 @@ libyaml/yaml-0.2.5.tar.gz:
 ruby/bundler-2.6.9.gem:
   size: 455168
   sha: sha256:a25675ffbd055ae1186766cc1e120b4cf62588e88abb59b99c57e22b1c55c9eb
-ruby/ruby-3.4.13.tar.gz:
-  size: 22523151
-  sha: sha256:d0d3bf3dd8c224a3c3b7ecd816a0f1b2cbcf4f87b5afcbdbe91d3fef177f351a
+ruby/ruby-3.4.12.tar.gz:
+  size: 22498017
+  sha: sha256:5e5d85ad93b0adcccbad47733680f4892bd0078e3342437f7babce01c1872479
 ruby/rubygems-3.6.9.tgz:
   size: 967932
   sha: sha256:ffdd46c6adbecb9dac561cc003666406efd2ed93ca21b5fcc47062025007209d
