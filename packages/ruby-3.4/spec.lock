@@ -1,0 +1,4 @@
+name: ruby-3.4
+fingerprint: 8b359cf582a3a071642682852106f3b3068cabd3d3ab6010150325148fc66298
+dependencies:
+- rust-1-linux
