@@ -23,3 +23,8 @@ name: ssl-gateway-v1.4.9
   url: https://s3-eu-west-1.amazonaws.com/anynines-bosh-releases/ssl-gateway-v1.4.9.tgz
   sha: ffdba117f24631cf963a7bbba0e305ced59bb23a375343f0ad83eaccd3d48ab5
   version: 1.4.9
+
+name: ssl-gateway-v1.4.10
+  url: https://s3-eu-west-1.amazonaws.com/anynines-bosh-releases/ssl-gateway-v1.4.10.tgz
+  sha: 3ed197148ddebe0c6aabefc897b94fd28f8611bc556ef3fa940542b350403936
+  version: 1.4.10
