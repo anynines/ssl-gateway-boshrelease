@@ -1,7 +1,7 @@
 # abort script on any command that exit with a non zero value
 set -e
 
-bundle_cmd=/var/vcap/packages/ruby/bin/bundle
+source /var/vcap/packages/ruby-3.4/bosh/compile.env
 libpq_dir=/var/vcap/packages/libpq
 
 mkdir -p ${BOSH_INSTALL_TARGET}
@@ -9,10 +9,9 @@ rm -rf ${BOSH_INSTALL_TARGET}/*
 cp -Ra virtual_host_service_api/* ${BOSH_INSTALL_TARGET}
 cd ${BOSH_INSTALL_TARGET}
 
-export PATH="$PATH:/var/vcap/packages/ruby/bin"
-
-${bundle_cmd} lock --add-platform x86_64-linux
-${bundle_cmd} config build.pg --with-pg-lib=${libpq_dir}/lib --with-pg-include=${libpq_dir}/include
-${bundle_cmd} config set --local deployment 'true'
-${bundle_cmd} config set --local without 'development test'
-${bundle_cmd} install
+bundle lock --add-platform x86_64-linux
+bundle config build.pg --with-pg-lib=${libpq_dir}/lib --with-pg-include=${libpq_dir}/include
+bundle config set --local deployment 'true'
+bundle config set --local without 'development test'
+bosh_bundle_local
+bosh_generate_runtime_env
