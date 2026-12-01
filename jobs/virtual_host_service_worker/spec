@@ -7,7 +7,6 @@ templates:
   config/amqp.yml.erb: config/amqp.yml
 
 packages:
-- ruby
 - virtual_host_service_worker
 
 properties:
