@@ -19,7 +19,7 @@ export ZLIB_PATH=/var/vcap/packages/zlib
 echo "Compiling and installing ruby..."
 tar xfz ruby/ruby-$RUBY_VERSION.tar.gz
 cd ruby-$RUBY_VERSION
-./configure --prefix=${BOSH_INSTALL_TARGET} --enable-shared --disable-install-doc --with-opt-dir=$LIBYAML_PATH --with-opt-dir=$ZLIB_PATH
+./configure --prefix=${BOSH_INSTALL_TARGET} --enable-shared --disable-install-doc --with-libyaml-dir=$LIBYAML_PATH --with-zlib-dir=$ZLIB_PATH --with-opt-dir=$LIBYAML_PATH:$ZLIB_PATH
 make -j${CPUS} && make install
 echo "Finished installing ruby."
 cd ..
