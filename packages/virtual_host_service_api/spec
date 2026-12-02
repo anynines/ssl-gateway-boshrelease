@@ -1,10 +1,7 @@
 ---
 name: virtual_host_service_api
 dependencies:
-- ruby
+- ruby-3.4
 - libpq
 files:
-- ruby/ruby-3.4.12.tar.gz
-- ruby/rubygems-3.6.9.tgz
-- ruby/bundler-2.6.9.gem
 - virtual_host_service_api/**/*

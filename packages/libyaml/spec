@@ -1,5 +1,0 @@
----
-name: libyaml
-dependencies: []
-files:
-- libyaml/yaml-0.2.5.tar.gz

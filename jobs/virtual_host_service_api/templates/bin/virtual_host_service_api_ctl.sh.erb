@@ -8,7 +8,7 @@ source /var/vcap/jobs/virtual_host_service_api/helpers/ctl_setup.sh 'virtual_hos
 
 export PATH=/var/vcap/packages/ruby/bin:$PATH
 export HOME=/home/vcap # rake needs it to be set to run tasks
-export bundle_cmd=/var/vcap/packages/ruby/bin/bundle
+export bundle_cmd=/var/vcap/packages/ruby-3.4/bin/bundle
 export C_INCLUDE_PATH=/var/vcap/packages/libpq/include:$C_INCLUDE_PATH
 export LIBRARY_PATH=/var/vcap/packages/libpq/lib:$LIBRARY_PATH
 export LANG=en_US.UTF-8

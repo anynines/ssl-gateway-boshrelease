@@ -1,9 +1,0 @@
----
-name: ruby
-dependencies:
-- libyaml
-- zlib
-files:
-- ruby/ruby-3.4.12.tar.gz
-- ruby/rubygems-3.6.9.tgz
-- ruby/bundler-2.6.9.gem

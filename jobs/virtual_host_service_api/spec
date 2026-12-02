@@ -11,10 +11,7 @@ templates:
   data/properties.sh: data/properties.sh
 
 packages:
-- ruby
 - libpq
-- libyaml
-- zlib
 - virtual_host_service_api
 
 properties:
